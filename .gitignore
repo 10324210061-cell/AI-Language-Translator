@@ -1,0 +1,17 @@
+# System files
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Node modules (future use ke liye, safe side)
+node_modules/
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# Cache files
+.cache/
